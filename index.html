@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Đề đánh giá đầu vào E1 React Native — mã E1-A, 45 phút, mở tài liệu, không sử dụng AI.">
+  <title>Pre-test E1 · React Native | Education AI</title>
+  <style>
+    :root { --bg:#f5f7fb; --surface:#fff; --surface-2:#f8fafc; --ink:#152238; --muted:#617087; --line:#dfe5ee; --blue:#3154d4; --blue-dark:#263fa4; --blue-soft:#edf1ff; --green:#0d826f; --green-soft:#e9f8f2; --orange:#9b5d04; --orange-soft:#fff5e3; --red:#ae3944; --shadow:0 12px 38px rgba(16,31,61,.06); --radius:17px; }
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;letter-spacing:0}button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #9aafff;outline-offset:2px}
+    .topline{height:5px;background:linear-gradient(90deg,#3154d4,#5f72ef 56%,#24b4a2)}
+    .shell{max-width:1350px;margin:0 auto;padding:28px 28px 80px}
+    .topbar{display:flex;justify-content:space-between;gap:16px;align-items:center;margin-bottom:25px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.015em}.brand-logo{display:grid;place-items:center;width:36px;height:36px;border-radius:11px;color:#fff;background:#233d9e;font-size:13px;font-weight:800;letter-spacing:-.03em}.brand-sub{display:block;color:var(--muted);font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;margin-top:-4px}
+    .top-actions{display:flex;gap:8px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 15px;min-height:42px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font-weight:700;font-size:13px;line-height:1.2;text-decoration:none;transition:background .15s,transform .15s}.btn:hover{background:#f3f5fa;text-decoration:none}.btn:active{transform:translateY(1px)}.btn.primary{background:var(--blue);color:#fff;border-color:var(--blue)}.btn.primary:hover{background:var(--blue-dark)}.btn.ghost{background:transparent}.btn.small{min-height:35px;padding:7px 10px;font-size:12px}.btn.danger{color:var(--red)}.btn:disabled{opacity:.5;cursor:not-allowed}
+    .hero{background:linear-gradient(113deg,#162853 0%,#2542a2 70%,#3b60c8 100%);border-radius:22px;color:#fff;padding:35px 42px;margin-bottom:22px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:340px;height:340px;border:1px solid rgba(255,255,255,.12);border-radius:50%;right:-90px;top:-150px;box-shadow:0 0 0 70px rgba(255,255,255,.028),0 0 0 145px rgba(255,255,255,.02);pointer-events:none}.hero > *{position:relative;z-index:1}.eyebrow{display:inline-flex;align-items:center;gap:7px;font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:#baccff}.eyebrow .dot{width:7px;height:7px;background:#64e0b7;border-radius:50%}.hero h1{font-size:clamp(30px,4.3vw,46px);line-height:1.12;letter-spacing:-.035em;margin:13px 0 10px;font-weight:850}.hero p{color:#d4dffc;font-size:15px;max-width:700px;margin:0}.hero-stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.stat{background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.18);border-radius:9px;padding:8px 13px;color:#fff;font-size:13px;font-weight:700}.stat span{color:#c8d5ff;font-weight:500;margin-right:6px}
+    .layout{display:grid;grid-template-columns:220px minmax(0,1fr) 242px;gap:20px;align-items:start}.side{position:sticky;top:20px}.rail,.panel,.section{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:var(--radius)}.rail{padding:18px 13px}.rail h2,.panel h2{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 12px 10px;font-weight:800}.nav-link{display:flex;align-items:center;justify-content:space-between;padding:11px 12px;border-radius:10px;color:#3d4e67;font-size:13px;font-weight:650;gap:10px}.nav-link:hover{background:var(--surface-2);text-decoration:none}.nav-link.active{background:var(--blue-soft);color:var(--blue)}.nav-link span:last-child{font-size:12px;color:#8290a6;white-space:nowrap}.nav-link.active span:last-child{color:var(--blue)}.side-note{border-top:1px solid var(--line);padding:15px 10px 5px;font-size:12px;color:var(--muted);line-height:1.5;margin-top:15px}.right-side{display:flex;flex-direction:column;gap:14px}.panel{padding:20px}.panel h2{margin-left:0}.panel .big{font-size:26px;font-weight:850;line-height:1.15;font-variant-numeric:tabular-nums}.panel .small{font-size:12px;color:var(--muted)}.progressbar{height:8px;border-radius:30px;background:#e9edf6;overflow:hidden;margin:13px 0}.progressbar>div{width:0;height:100%;border-radius:30px;background:linear-gradient(90deg,#3154d4,#5c7dff);transition:width .2s}.timer-row{display:flex;justify-content:space-between;align-items:center;gap:8px}.timer-value{font-size:27px;font-weight:850;letter-spacing:-.04em;font-variant-numeric:tabular-nums}.timer-value.ended{color:var(--red)}.hint-list{margin:0;padding-left:17px;color:#42546e;font-size:12px}.hint-list li{margin-bottom:8px}.note{background:var(--orange-soft);border:1px solid #f0dfbc;color:#78500d;border-radius:10px;padding:11px 13px;font-size:12px;line-height:1.5}.success-note{background:var(--green-soft);border-color:#c7e8df;color:#0c6558}.muted{color:var(--muted)}
+    main{min-width:0;display:flex;flex-direction:column;gap:20px}.section{padding:28px 30px;scroll-margin-top:18px}.section-header{display:flex;align-items:flex-start;justify-content:space-between;gap:15px;margin-bottom:18px}.section-kicker{font-size:11px;color:var(--blue);letter-spacing:.12em;font-weight:800;text-transform:uppercase;margin:0 0 4px}.section h2{font-size:23px;line-height:1.25;letter-spacing:-.025em;margin:0;font-weight:800}.pill{display:inline-flex;align-items:center;white-space:nowrap;padding:5px 10px;border-radius:8px;color:#33529a;background:#edf2ff;font-size:12px;font-weight:750}.description{color:#45556c;margin:0 0 19px}.notice{background:var(--blue-soft);border-left:3px solid var(--blue);border-radius:0 9px 9px 0;padding:12px 15px;margin:16px 0 22px;font-size:13px;color:#354c82}.softline{height:1px;background:var(--line);margin:24px 0}
+    .field{margin:17px 0}.field label{display:block;margin-bottom:7px;font-size:13px;font-weight:750;color:#253953}.field .sub{display:block;margin:-3px 0 8px;color:var(--muted);font-weight:400;font-size:12px}input[type="text"],input[type="url"],input[type="date"],select,textarea{width:100%;border:1px solid #d9e0eb;border-radius:9px;padding:11px 12px;background:#fff;color:var(--ink);font-size:13px;transition:border .15s,box-shadow .15s}textarea{resize:vertical;min-height:92px;line-height:1.65}textarea:focus,input:focus,select:focus{border-color:#8da3ee;box-shadow:0 0 0 3px #e8edff;outline:none}textarea::placeholder,input::placeholder{color:#9aa5b6}.field-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field-grid .field{margin:0}.exercise-card{background:#fbfcff;border:1px solid var(--line);border-radius:11px;padding:18px;margin:14px 0}.exercise-card h3{font-size:15px;font-weight:800;margin:0 0 8px}.exercise-card p{font-size:13px;color:#4b5b73;margin:0}.bullet-list{margin:12px 0;padding-left:22px}.bullet-list li{margin-bottom:10px;padding-left:2px}.bullet-list code,.description code{background:#edf1fa;border-radius:5px;padding:1px 5px;font:12px ui-monospace,SFMono-Regular,Consolas,monospace}.check-list{display:grid;gap:12px}.checkitem{display:flex;align-items:flex-start;gap:11px;font-size:13px;cursor:pointer}.checkitem input{margin-top:4px;accent-color:var(--blue);width:16px;height:16px;flex:0 0 auto}.checkitem strong{font-weight:650}.code-block{border:1px solid #253c5f;border-radius:12px;background:#152338;color:#dfe8ff;overflow:auto;margin:18px 0 10px}.code-top{display:flex;justify-content:space-between;align-items:center;background:#20334e;border-bottom:1px solid #324764;color:#b4c7e7;font:12px system-ui;padding:9px 15px}.code-block pre{margin:0;padding:17px 19px;font:12.5px/1.8 ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;tab-size:2;white-space:pre;overflow:auto}.code-block .line-no{display:inline-block;color:#7c91b1;width:22px;user-select:none}.code-block .hl{background:#32435d;border-radius:3px;padding:3px 2px}.case{border:1px solid var(--line);border-radius:12px;margin:13px 0;padding:18px;background:#fff}.case-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px}.case-head strong{font-size:14px}.case-head span{font-size:11px;font-weight:750;color:var(--green);background:var(--green-soft);border-radius:6px;padding:3px 8px}.case-fields{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.case .field{margin:9px 0}.case textarea{min-height:65px}.source-link{display:flex;gap:12px;align-items:center;border-radius:12px;background:#f0f6ff;border:1px solid #dbe6fb;padding:16px;margin:16px 0}.source-icon{display:grid;place-items:center;background:#dfe9ff;width:38px;height:38px;border-radius:10px;font-size:19px;flex:0 0 auto}.source-link .title{font-size:13px;font-weight:800}.source-link .url{font-size:12px;overflow-wrap:anywhere}.source-link .label{font-size:12px;color:#53678a;margin:1px 0 0}.submission{background:linear-gradient(135deg,#f8faff,#fff);border:1px solid #dae4f4;border-radius:13px;padding:19px}.submission h3{margin:0 0 9px;font-size:16px}.submission .field{margin:13px 0}.repo-tree{font:12px/1.9 ui-monospace,Consolas,monospace;background:#f6f8fc;border:1px solid var(--line);border-radius:10px;padding:12px 16px;white-space:pre-wrap;color:#40506a;margin:13px 0}.bottom-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:19px}.state-line{font-size:12px;color:var(--muted);margin-top:9px;min-height:19px}.footer{color:#7d8ba1;text-align:center;font-size:12px;margin-top:29px}.tag{display:inline-flex;border-radius:20px;padding:4px 10px;background:#e9f6ee;color:#176b52;font-size:12px;font-weight:750}.hidden{display:none!important}
+    @media(max-width:1130px){.layout{grid-template-columns:170px minmax(0,1fr)}.right-side{grid-column:2;display:grid;grid-template-columns:1fr 1fr}.side{top:12px}.rail{padding:12px 7px}.nav-link{font-size:12px;padding:11px 8px}}@media(max-width:760px){.shell{padding:14px 12px 60px}.topbar{align-items:flex-start}.top-actions .print-button{display:none}.brand-sub{font-size:10px}.hero{padding:27px 22px;border-radius:16px}.hero h1{font-size:30px}.layout{display:flex;flex-direction:column;gap:13px}.side{position:static;width:100%}.rail{padding:13px}.rail h2,.side-note{display:none}.nav-links{display:flex;overflow:auto;gap:4px;scrollbar-width:thin}.nav-link{white-space:nowrap;padding:8px 10px}.nav-link span:last-child{display:none}main{width:100%;gap:13px}.section{padding:21px 18px;scroll-margin-top:12px}.section h2{font-size:20px}.right-side{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:12px}.panel{padding:17px}.field-grid,.case-fields{grid-template-columns:1fr}.case-fields .field{margin:7px 0}.timer-value{font-size:22px}}@media(max-width:470px){.right-side{grid-template-columns:1fr}.hero-stats{gap:6px}.stat{padding:5px 8px;font-size:11px}.section-header{display:block}.section-header .pill{margin-top:9px}.topbar .top-actions{justify-content:flex-end}.btn{padding:9px 11px}.case{padding:12px}}
+    @media print{body{background:#fff;color:#111}.topline,.top-actions,.side,.right-side,.bottom-actions,.no-print,.timer-row{display:none!important}.shell{padding:0;max-width:none}.hero{background:#fff;color:#111;padding:15px 0 20px;margin:0;border-radius:0;border-bottom:2px solid #111}.hero:after{display:none}.hero h1{font-size:25px}.hero p,.hero .eyebrow{color:#333}.hero-stats{margin-top:12px}.stat{background:#fff;border:1px solid #aaa;color:#222}.stat span{color:#666}.layout{display:block}.section{page-break-inside:avoid;border:0;box-shadow:none;padding:18px 0;border-bottom:1px solid #ddd}.section h2{font-size:18px}.exercise-card,.submission,.source-link{background:white}.code-block{background:white;color:black;border-color:#bbb}.code-block .code-top{background:#eee;color:#111}.code-block pre{color:#111}.code-block .line-no{color:#555}.code-block .hl{background:#ddd}.field textarea,.field input,.field select{border:1px solid #aaa;min-height:25px}.footer{margin-top:10px} }
+  </style>
+</head>
+<body>
+<div class="topline"></div>
+<div class="shell">
+  <header class="topbar">
+    <div class="brand"><div class="brand-logo">E1</div><div><div>EDUCATION AI <span class="muted">/ Kiểm tra đầu vào</span></div><span class="brand-sub">Lập trình trên các thiết bị di động</span></div></div>
+    <div class="top-actions"><button class="btn small print-button" id="printBtn" type="button">⎙ In đề</button><button class="btn small" id="exportTop" type="button">↓ Xuất câu trả lời</button></div>
+  </header>
+
+  <section class="hero" aria-labelledby="examTitle">
+    <div class="eyebrow"><span class="dot"></span> ĐÁNH GIÁ ĐẦU VÀO · OPEN-BOOK / NO-AI</div>
+    <h1 id="examTitle">Pre-test E1<br>React Native</h1>
+    <p>Đo năng lực lập trình độc lập: phân tích yêu cầu, hiện thực ứng dụng, sửa lỗi và kiểm thử. Sinh viên làm bài cá nhân, được tham khảo học liệu nhưng không sử dụng công cụ AI.</p>
+    <div class="hero-stats"><span class="stat"><span>Mã đề</span> E1-A</span><span class="stat"><span>Thời lượng</span> 45 phút</span><span class="stat"><span>Thang điểm</span> 100</span><span class="stat"><span>Hình thức</span> Cá nhân</span></div>
+  </section>
+
+  <div class="layout">
+    <aside class="side" aria-label="Điều hướng đề kiểm tra">
+      <nav class="rail">
+        <h2>Nội dung đề</h2>
+        <div class="nav-links">
+          <a class="nav-link active" href="#thong-tin" data-target="thong-tin">Thông tin<span>—</span></a>
+          <a class="nav-link" href="#phan-1" data-target="phan-1">01 · Phân tích<span>20đ</span></a>
+          <a class="nav-link" href="#phan-2" data-target="phan-2">02 · Lập trình<span>35đ</span></a>
+          <a class="nav-link" href="#phan-3" data-target="phan-3">03 · Sửa lỗi<span>25đ</span></a>
+          <a class="nav-link" href="#phan-4" data-target="phan-4">04 · Kiểm thử<span>20đ</span></a>
+          <a class="nav-link" href="#nop-bai" data-target="nop-bai">Nộp bài GitHub<span>↗</span></a>
+        </div>
+        <div class="side-note">Đề giữ nguyên nội dung và phân bổ điểm từ bản Word E1-A. Đây là biểu mẫu tự điền, không chấm tự động.</div>
+      </nav>
+    </aside>
+
+    <main>
+      <section class="section" id="thong-tin">
+        <div class="section-header"><div><div class="section-kicker">Thông tin & quy định</div><h2>Trước khi bắt đầu</h2></div><span class="pill">Bắt buộc đọc</span></div>
+        <div class="field-grid">
+          <div class="field"><label for="studentId">Mã sinh viên ẩn danh <span aria-hidden="true">*</span></label><input id="studentId" type="text" maxlength="20" autocomplete="off" placeholder="Ví dụ: SV001"></div>
+          <div class="field"><label for="examDate">Ngày thực hiện</label><input id="examDate" type="date"></div>
+          <div class="field"><label for="classCode">Mã lớp (tùy chọn)</label><input id="classCode" type="text" maxlength="40" placeholder="Ví dụ: CNTT-K... (không ghi họ tên)"></div>
+          <div class="field"><label for="environment">Môi trường lập trình</label><select id="environment"><option value="">-- Chọn môi trường --</option><option value="Expo Snack">Expo Snack</option><option value="Expo cục bộ">Expo cục bộ</option></select></div>
+        </div>
+        <div class="notice"><strong>Quy định Open-book / No-AI:</strong> Được tham khảo giáo trình, tài liệu học tập và tài liệu kỹ thuật được giảng viên cho phép; dùng VS Code, Expo hoặc Expo Snack. <strong>Không sử dụng ChatGPT, Gemini, Copilot hay chức năng sinh mã bằng AI.</strong> Không trao đổi bài, dùng mã nguồn chuẩn bị sẵn hoặc sao chép chương trình hoàn chỉnh. Mọi nhóm làm bài trong điều kiện như nhau.</div>
+        <div class="source-link"><div class="source-icon" aria-hidden="true">↗</div><div><div class="title">Tài liệu được phép tham khảo</div><a class="url" href="https://hoctructuyencntt.github.io/ltdd.html#bai-0" target="_blank" rel="noopener noreferrer">hoctructuyencntt.github.io/ltdd.html#bai-0</a><div class="label">Mở trang giáo trình do giảng viên cung cấp</div></div></div>
+        <label class="checkitem"><input type="checkbox" id="ackRules"><span><strong>Tôi đã đọc quy định</strong> và cam kết làm bài cá nhân, không sử dụng AI trong thời gian kiểm tra.</span></label>
+      </section>
+
+      <section class="section" id="phan-1">
+        <div class="section-header"><div><div class="section-kicker">Phần 01 / 04</div><h2>Phân tích yêu cầu</h2></div><span class="pill">20 điểm · 7 phút</span></div>
+        <div class="exercise-card"><h3>Bài toán: “Ghi nhớ nhanh”</h3><p>Xây dựng ứng dụng có một ô nhập nội dung, nút <strong>Lưu</strong>, nút <strong>Xóa</strong> và vùng hiển thị kết quả. Khi bấm Lưu, ứng dụng lưu và hiển thị nội dung đã nhập sau khi loại khoảng trắng ở đầu/cuối. Nếu nội dung chỉ toàn khoảng trắng hoặc rỗng thì <strong>không ghi đè kết quả cũ</strong>. Nút Xóa đưa ô nhập và kết quả về trạng thái ban đầu <strong>“Chưa lưu nội dung”</strong>.</p></div>
+        <div class="field"><label for="q11">1.1. Xác định dữ liệu đầu vào và những kết quả giao diện cần hiển thị.</label><textarea id="q11" placeholder="Nhập phần phân tích của bạn..."></textarea></div>
+        <div class="field"><label for="q12">1.2. Nêu ít nhất hai giá trị state cần quản lý và vai trò của mỗi state.</label><textarea id="q12" placeholder="Nêu các state và vai trò tương ứng..."></textarea></div>
+        <div class="field"><label for="q13">1.3. Mô tả luồng xử lý khi nhập, nhấn Lưu và nhấn Xóa.</label><textarea id="q13" placeholder="Mô tả các bước xử lý..."></textarea></div>
+        <div class="field"><label for="q14">1.4. Chỉ ra một tình huống đầu vào không hợp lệ và cách xử lý.</label><textarea id="q14" placeholder="Nêu tình huống và cách xử lý..."></textarea></div>
+      </section>
+
+      <section class="section" id="phan-2">
+        <div class="section-header"><div><div class="section-kicker">Phần 02 / 04</div><h2>Lập trình ứng dụng</h2></div><span class="pill">35 điểm · 22 phút</span></div>
+        <p class="description">Viết ứng dụng React Native trong <strong>Expo Snack hoặc Expo cục bộ</strong> theo môi trường được giảng viên chỉ định. Mã nguồn lưu trong tệp <code>App.js</code> trên GitHub.</p>
+        <div class="exercise-card"><h3>Yêu cầu chức năng bắt buộc</h3><ul class="bullet-list"><li>Hiển thị tiêu đề <strong>“Ghi nhớ nhanh”</strong>, <code>TextInput</code>, nút <strong>“Lưu”</strong>, nút <strong>“Xóa”</strong> và <code>Text</code> hiển thị kết quả.</li><li>Ô nhập cập nhật theo thao tác người dùng; sử dụng <strong>state</strong> để quản lý dữ liệu.</li><li>Nhấn <strong>Lưu</strong>: hiển thị <strong>“Nội dung đã lưu: &lt;giá trị&gt;”</strong>, loại khoảng trắng đầu/cuối; không ghi đè nếu kết quả rỗng hoặc chỉ có khoảng trắng.</li><li>Nhấn <strong>Xóa</strong>: làm rỗng ô nhập và kết quả, trở về <strong>“Chưa lưu nội dung”</strong>.</li><li>Ứng dụng chạy và tương tác được trong môi trường đã chọn; <strong>không cần API, đăng nhập hay cơ sở dữ liệu</strong>.</li></ul></div>
+        <div class="notice"><strong>Không có mã mẫu hoặc lời giải.</strong> Tự viết và kiểm tra <code>App.js</code> ở môi trường React Native; trang đề này chỉ lưu câu trả lời lý thuyết và minh chứng tự khai báo, không thay thế Expo.</div>
+        <div class="field"><label for="snackLink">Link Expo Snack (tùy chọn)</label><span class="sub">Ghi thêm nếu sử dụng Snack; vẫn cần lưu mã nguồn ở repository GitHub.</span><input id="snackLink" type="url" placeholder="https://snack.expo.dev/..."></div>
+        <div class="field"><label for="implementationNotes">Ghi chú triển khai (tùy chọn)</label><textarea id="implementationNotes" placeholder="Nêu môi trường, bước chạy, khó khăn hoặc chức năng chưa hoàn thành..."></textarea></div>
+      </section>
+
+      <section class="section" id="phan-3">
+        <div class="section-header"><div><div class="section-kicker">Phần 03 / 04</div><h2>Phát hiện và sửa lỗi</h2></div><span class="pill">25 điểm · 8 phút</span></div>
+        <p class="description">Đoạn mã <strong>độc lập</strong> dưới đây có lỗi liên quan đến xử lý sự kiện. Hãy xác định dòng lỗi, giải thích hiện tượng có thể xảy ra và viết cách sửa đúng. <strong>Không cần viết lại toàn bộ component.</strong></p>
+        <div class="code-block" role="region" aria-label="Đoạn mã tìm lỗi" tabindex="0"><div class="code-top"><span>React Native · Đoạn mã cần phân tích</span><span>JSX</span></div><pre><span class="line-no">1</span>const [count, setCount] = useState(0);
+<span class="line-no">2</span>const increase = () =&gt; setCount(count + 1);
+<span class="line-no">3</span>return (
+<span class="line-no">4</span>  &lt;View&gt;
+<span class="line-no">5</span>    &lt;Text&gt;{count}&lt;/Text&gt;
+<span class="line-no">6</span>    <span class="hl">&lt;Button title="Tăng" onPress={increase()} /&gt;</span>
+<span class="line-no">7</span>  &lt;/View&gt;
+<span class="line-no">8</span>);</pre></div>
+        <div class="note">Giả sử <code>useState</code>, <code>View</code>, <code>Text</code> và <code>Button</code> đã import đúng. Nếu chỉ phân tích mã, không được tự nhận đã chạy chương trình.</div>
+        <div class="field"><label for="q31">3.1. Xác định dòng có lỗi.</label><textarea id="q31" placeholder="Nêu dòng hoặc biểu thức cần sửa..." style="min-height:67px"></textarea></div>
+        <div class="field"><label for="q32">3.2. Giải thích hiện tượng có thể xảy ra và nguyên nhân.</label><textarea id="q32" placeholder="Giải thích vì sao đoạn mã có vấn đề..."></textarea></div>
+        <div class="field"><label for="q33">3.3. Viết cách sửa đúng (chỉ phần cần sửa).</label><textarea id="q33" placeholder="Nhập đoạn mã sửa lỗi và giải thích ngắn..." style="font-family:ui-monospace,Consolas,monospace"></textarea></div>
+      </section>
+
+      <section class="section" id="phan-4">
+        <div class="section-header"><div><div class="section-kicker">Phần 04 / 04</div><h2>Kiểm thử và giải thích</h2></div><span class="pill">20 điểm · 8 phút</span></div>
+        <p class="description">Đề xuất và thực hiện <strong>nếu môi trường cho phép</strong> ít nhất 4 ca kiểm thử đối với ứng dụng ở Phần 2. Mỗi ca ghi đủ: <strong>dữ liệu/trạng thái ban đầu → hành động → kết quả mong đợi → kết quả quan sát → kết luận</strong>.</p>
+        <div class="note">Nếu ứng dụng chưa chạy được hoặc bạn chưa thực hiện phép thử, hãy ghi <strong>“Chưa kiểm chứng”</strong>. Không tự điền kết quả quan sát giả.</div>
+        <div id="testCases">
+          <div class="case" data-case="1"><div class="case-head"><strong>T1 · Dữ liệu hợp lệ</strong><span>Bắt buộc</span></div><div class="case-fields"><div class="field"><label for="t1_start">Dữ liệu / trạng thái ban đầu</label><textarea id="t1_start" placeholder="Ví dụ: trạng thái trước thao tác..."></textarea></div><div class="field"><label for="t1_action">Hành động thực hiện</label><textarea id="t1_action" placeholder="Nhập thao tác kiểm thử..."></textarea></div><div class="field"><label for="t1_expected">Kết quả mong đợi</label><textarea id="t1_expected" placeholder="Mô tả kết quả đúng theo đề..."></textarea></div><div class="field"><label for="t1_observed">Kết quả quan sát</label><textarea id="t1_observed" placeholder="Nếu chưa chạy: ghi Chưa kiểm chứng"></textarea></div></div><div class="field"><label for="t1_conclusion">Kết luận</label><select id="t1_conclusion"><option value="">-- Chọn sau khi kiểm thử --</option><option>Đạt — đã kiểm chứng</option><option>Không đạt — đã kiểm chứng</option><option>Chưa kiểm chứng</option></select></div></div>
+          <div class="case" data-case="2"><div class="case-head"><strong>T2 · Chuỗi rỗng</strong><span>Bắt buộc</span></div><div class="case-fields"><div class="field"><label for="t2_start">Dữ liệu / trạng thái ban đầu</label><textarea id="t2_start" placeholder="Trạng thái trước khi thử chuỗi rỗng..."></textarea></div><div class="field"><label for="t2_action">Hành động thực hiện</label><textarea id="t2_action" placeholder="Nhập thao tác kiểm thử..."></textarea></div><div class="field"><label for="t2_expected">Kết quả mong đợi</label><textarea id="t2_expected" placeholder="Mô tả kỳ vọng..."></textarea></div><div class="field"><label for="t2_observed">Kết quả quan sát</label><textarea id="t2_observed" placeholder="Nếu chưa chạy: ghi Chưa kiểm chứng"></textarea></div></div><div class="field"><label for="t2_conclusion">Kết luận</label><select id="t2_conclusion"><option value="">-- Chọn sau khi kiểm thử --</option><option>Đạt — đã kiểm chứng</option><option>Không đạt — đã kiểm chứng</option><option>Chưa kiểm chứng</option></select></div></div>
+          <div class="case" data-case="3"><div class="case-head"><strong>T3 · Chuỗi chỉ có khoảng trắng</strong><span>Bắt buộc</span></div><div class="case-fields"><div class="field"><label for="t3_start">Dữ liệu / trạng thái ban đầu</label><textarea id="t3_start" placeholder="Trạng thái trước khi thử chuỗi khoảng trắng..."></textarea></div><div class="field"><label for="t3_action">Hành động thực hiện</label><textarea id="t3_action" placeholder="Nhập thao tác kiểm thử..."></textarea></div><div class="field"><label for="t3_expected">Kết quả mong đợi</label><textarea id="t3_expected" placeholder="Mô tả kỳ vọng..."></textarea></div><div class="field"><label for="t3_observed">Kết quả quan sát</label><textarea id="t3_observed" placeholder="Nếu chưa chạy: ghi Chưa kiểm chứng"></textarea></div></div><div class="field"><label for="t3_conclusion">Kết luận</label><select id="t3_conclusion"><option value="">-- Chọn sau khi kiểm thử --</option><option>Đạt — đã kiểm chứng</option><option>Không đạt — đã kiểm chứng</option><option>Chưa kiểm chứng</option></select></div></div>
+          <div class="case" data-case="4"><div class="case-head"><strong>T4 · Thao tác Xóa</strong><span>Bắt buộc</span></div><div class="case-fields"><div class="field"><label for="t4_start">Dữ liệu / trạng thái ban đầu</label><textarea id="t4_start" placeholder="Trạng thái trước khi nhấn Xóa..."></textarea></div><div class="field"><label for="t4_action">Hành động thực hiện</label><textarea id="t4_action" placeholder="Nhập thao tác kiểm thử..."></textarea></div><div class="field"><label for="t4_expected">Kết quả mong đợi</label><textarea id="t4_expected" placeholder="Mô tả kỳ vọng..."></textarea></div><div class="field"><label for="t4_observed">Kết quả quan sát</label><textarea id="t4_observed" placeholder="Nếu chưa chạy: ghi Chưa kiểm chứng"></textarea></div></div><div class="field"><label for="t4_conclusion">Kết luận</label><select id="t4_conclusion"><option value="">-- Chọn sau khi kiểm thử --</option><option>Đạt — đã kiểm chứng</option><option>Không đạt — đã kiểm chứng</option><option>Chưa kiểm chứng</option></select></div></div>
+        </div>
+      </section>
+
+      <section class="section" id="nop-bai">
+        <div class="section-header"><div><div class="section-kicker">Nộp bài · GitHub</div><h2>Hoàn tất & bàn giao</h2></div><span class="pill">1 link GitHub</span></div>
+        <p class="description">Giữ mã nguồn và câu trả lời trong <strong>một repository GitHub</strong>. Hãy xuất tệp câu trả lời từ trang này, bổ sung mã nguồn từ Expo, rồi push lên repository. Để bảo vệ tính độc lập, chỉ công khai bài hoặc chia sẻ quyền đọc <strong>sau khi hết giờ kiểm tra</strong> theo hướng dẫn giảng viên.</p>
+        <div class="submission">
+          <h3>Cấu trúc repository đề nghị</h3>
+          <div class="repo-tree">react-native-pretest/
+├── App.js                  # Mã nguồn tự viết
+├── TRA_LOI.md              # Xuất từ trang này
+├── README.md               # Cách chạy ứng dụng
+└── evidence/               # Ảnh chạy thử (nếu có)
+    ├── KetQua_Luu.png
+    └── KetQua_Xoa.png</div>
+          <div class="field"><label for="githubUrl">Đường link GitHub repository</label><input id="githubUrl" type="url" autocomplete="off" spellcheck="false" placeholder="https://github.com/ten-tai-khoan/react-native-pretest"><span class="sub">Chỉ cần một link repository. Link nhánh/commit cụ thể có thể ghi vào README nếu giảng viên yêu cầu.</span></div>
+          <div class="field"><label for="commitId">Mã commit cuối khi hết giờ (nếu có)</label><input id="commitId" type="text" placeholder="Ví dụ: a1b2c3d" maxlength="64"></div>
+          <div class="check-list">
+            <label class="checkitem"><input type="checkbox" id="submitSource"><span>Tôi đã đưa <strong>App.js</strong> lên repository.</span></label>
+            <label class="checkitem"><input type="checkbox" id="submitAnswers"><span>Tôi đã đưa <strong>TRA_LOI.md</strong> lên repository.</span></label>
+            <label class="checkitem"><input type="checkbox" id="submitGuide"><span>Tôi đã bổ sung hướng dẫn chạy trong <strong>README.md</strong>.</span></label>
+          </div>
+        </div>
+        <div class="bottom-actions"><button class="btn primary" type="button" id="exportMd">↓ Tải TRA_LOI.md</button><button class="btn" type="button" id="exportTxt">↓ Tải TRA_LOI.txt</button><button class="btn" type="button" id="copySubmission">▣ Sao chép thông tin nộp</button><button class="btn" type="button" id="checkSubmission">✓ Kiểm tra trước khi nộp</button></div>
+        <div class="state-line" role="status" aria-live="polite" id="exportStatus"></div>
+        <div class="note" style="margin-top:15px"><strong>Trang này không gửi bài lên máy chủ.</strong> Sinh viên chỉ hoàn tất nộp bài khi gửi link GitHub vào biểu mẫu hoặc kênh nhận bài do giảng viên công bố. Nút “Kiểm tra trước khi nộp” chỉ kiểm tra thông tin nhập, <strong>không chấm điểm và không xác minh mã nguồn GitHub</strong>.</div>
+        <div class="softline"></div>
+        <button class="btn danger no-print" id="clearDraft" type="button">Xóa bản nháp trên trình duyệt</button>
+        <div class="state-line" id="saveStatus" aria-live="polite">Bản nháp sẽ được lưu cục bộ trên trình duyệt này khi nhập.</div>
+      </section>
+    </main>
+
+    <aside class="right-side" aria-label="Theo dõi quá trình làm bài">
+      <div class="panel"><h2>Tiến độ câu trả lời</h2><div class="big" id="progressText">0 / 29</div><div class="progressbar"><div id="progressFill"></div></div><div class="small">Theo các trường trả lời đã điền. Không phản ánh điểm số hay chất lượng bài làm.</div></div>
+      <div class="panel"><h2>Đồng hồ tham khảo</h2><div class="timer-row"><div class="timer-value" id="timer" aria-live="off">45:00</div><button id="timerAction" class="btn small" type="button">Bắt đầu</button></div><div class="small" id="timerNote">Chỉ đếm giờ khi bấm Bắt đầu. Hết giờ không tự khóa bài.</div></div>
+      <div class="panel"><h2>Phân bổ thời gian</h2><ul class="hint-list"><li>Phần 1: 7 phút · 20 điểm</li><li>Phần 2: 22 phút · 35 điểm</li><li>Phần 3: 8 phút · 25 điểm</li><li>Phần 4: 8 phút · 20 điểm</li></ul></div>
+      <div class="panel"><h2>Nhắc trước khi nộp</h2><ul class="hint-list"><li>Đúng mã sinh viên ẩn danh</li><li>Có <code>App.js</code> và <code>TRA_LOI.md</code></li><li>Có ít nhất 4 ca kiểm thử</li><li>Không giả định đã chạy chương trình</li><li>Gửi một link GitHub cho giảng viên</li></ul><div class="note success-note" style="margin-top:12px">Bản nháp lưu trên thiết bị đang dùng; để tránh mất dữ liệu, hãy tải <strong>TRA_LOI.md</strong> trước khi đóng trang.</div></div>
+    </aside>
+  </div>
+  <footer class="footer">Mốc 42.1 · Pre-test E1 · Tài liệu nội bộ · Chạy độc lập, không cần tài khoản và không gửi dữ liệu tới máy chủ</footer>
+</div>
+<script>
+(function () {
+  'use strict';
+  const STORAGE = 'education-ai-e1-a-v1';
+  const TIMER_STORAGE = 'education-ai-e1-a-timer-v1';
+  const ids = [
+    'studentId','examDate','classCode','environment','ackRules',
+    'q11','q12','q13','q14','snackLink','implementationNotes',
+    'q31','q32','q33','githubUrl','commitId','submitSource','submitAnswers','submitGuide'
+  ];
+  const testIds = [];
+  for (let i=1;i<=4;i++) for (const part of ['start','action','expected','observed','conclusion']) testIds.push('t'+i+'_'+part);
+  const inputs = [...ids,...testIds];
+  const byId = id => document.getElementById(id);
+  const fieldValue = id => {
+    const e = byId(id); return e.type === 'checkbox' ? e.checked : e.value;
+  };
+  let autosaveAllowed = true;
+  let timerDeadline = null;
+  function storageRead(key) { try { return localStorage.getItem(key); } catch(e) { return null; } }
+  function storageWrite(key, value) { try { localStorage.setItem(key,value); return true; } catch(e) { return false; } }
+  function storageRemove(key) { try { localStorage.removeItem(key); } catch(e) {} }
+  function restore(){
+    autosaveAllowed=false;
+    try {
+      const saved=JSON.parse(storageRead(STORAGE)||'null');
+      if(saved && typeof saved==='object'){
+        for (const id of inputs) if(Object.prototype.hasOwnProperty.call(saved,id)){
+          const el=byId(id); if(el.type==='checkbox')el.checked=!!saved[id]; else if(typeof saved[id]==='string')el.value=saved[id];
+        }
+      }
+    }catch(e){}
+    if(!byId('examDate').value){ const d=new Date(); const z=n=>String(n).padStart(2,'0'); byId('examDate').value=`${d.getFullYear()}-${z(d.getMonth()+1)}-${z(d.getDate())}`; }
+    autosaveAllowed=true;updateProgress();
+    const oldTimer=Number(storageRead(TIMER_STORAGE)); if(Number.isFinite(oldTimer)&&oldTimer>0)timerDeadline=oldTimer;
+    renderTimer();
+  }
+  let saveTick=0;
+  function save(){ if(!autosaveAllowed)return; const out={}; for(const id of inputs)out[id]=fieldValue(id);const ok=storageWrite(STORAGE,JSON.stringify(out)); byId('saveStatus').textContent= ok ? 'Đã lưu bản nháp trên trình duyệt này.' : 'Không thể lưu tự động. Hãy tải TRA_LOI.md để tránh mất dữ liệu.'; }
+  function scheduleSave(){ updateProgress();clearTimeout(saveTick);saveTick=setTimeout(save,250); }
+  function updateProgress(){
+    // Optional metadata and submission fields do not count as exam answers.
+    const mandatory=['studentId','environment','q11','q12','q13','q14','q31','q32','q33',...testIds];
+    const done=mandatory.filter(id=>String(fieldValue(id)||'').trim()).length;
+    byId('progressText').textContent=done+' / '+mandatory.length;
+    byId('progressFill').style.width=(100*done/mandatory.length).toFixed(1)+'%';
+  }
+  function friendlyId(){return (String(fieldValue('studentId')||'SVXXX').trim().toUpperCase().replace(/[^A-Z0-9_-]/g,'')||'SVXXX').slice(0,20);}
+  function literal(v){ return String(v||'').trim() || '[Chưa trả lời]'; }
+  function markdownText(){
+    const lines=[
+      '# PRE-TEST E1 — REACT NATIVE (E1-A)',
+      '',
+      '- Mã sinh viên: '+literal(fieldValue('studentId')),
+      '- Mã lớp: '+literal(fieldValue('classCode')),
+      '- Ngày thực hiện: '+literal(fieldValue('examDate')),
+      '- Môi trường: '+literal(fieldValue('environment')),
+      '- Hình thức: Open-book / No-AI; 45 phút; 100 điểm',
+      '- Giáo trình tham khảo: https://hoctructuyencntt.github.io/ltdd.html#bai-0',
+      '- Cam kết không dùng AI: '+(fieldValue('ackRules')?'Đã xác nhận':'Chưa xác nhận'),
+      '', '## PHẦN 1 — PHÂN TÍCH YÊU CẦU (20 ĐIỂM)',
+      '', '### 1.1. Đầu vào và kết quả hiển thị','',literal(fieldValue('q11')),
+      '', '### 1.2. Các state và vai trò','',literal(fieldValue('q12')),
+      '', '### 1.3. Luồng nhập / Lưu / Xóa','',literal(fieldValue('q13')),
+      '', '### 1.4. Đầu vào không hợp lệ và cách xử lý','',literal(fieldValue('q14')),
+      '', '## PHẦN 2 — LẬP TRÌNH (35 ĐIỂM)',
+      '', '- Mã nguồn React Native: xem `App.js` cùng repository',
+      '- Link Expo Snack (nếu có): '+literal(fieldValue('snackLink')),
+      '', '### Ghi chú triển khai','',literal(fieldValue('implementationNotes')),
+      '', '## PHẦN 3 — PHÁT HIỆN VÀ SỬA LỖI (25 ĐIỂM)',
+      '', '### 3.1. Dòng / biểu thức lỗi','',literal(fieldValue('q31')),
+      '', '### 3.2. Nguyên nhân và hiện tượng có thể xảy ra','',literal(fieldValue('q32')),
+      '', '### 3.3. Cách sửa','',literal(fieldValue('q33')),
+      '', '## PHẦN 4 — KIỂM THỬ (20 ĐIỂM)'
+    ];
+    const names=['Dữ liệu hợp lệ','Chuỗi rỗng','Chỉ có khoảng trắng','Xóa'];
+    for(let i=1;i<=4;i++){
+      lines.push('',`### T${i} — ${names[i-1]}`,'',
+       '**Dữ liệu/trạng thái ban đầu:**','',literal(fieldValue('t'+i+'_start')),'',
+       '**Hành động:**','',literal(fieldValue('t'+i+'_action')),'',
+       '**Kết quả mong đợi:**','',literal(fieldValue('t'+i+'_expected')),'',
+       '**Kết quả quan sát:**','',literal(fieldValue('t'+i+'_observed')),'',
+       '**Kết luận:** '+literal(fieldValue('t'+i+'_conclusion')));
+    }
+    lines.push('','## THÔNG TIN NỘP BÀI','',
+      '- GitHub repository: '+literal(fieldValue('githubUrl')),
+      '- Commit khi hết giờ: '+literal(fieldValue('commitId')),
+      '- Đã đưa App.js: '+(fieldValue('submitSource')?'Có':'Chưa xác nhận'),
+      '- Đã đưa TRA_LOI.md: '+(fieldValue('submitAnswers')?'Có':'Chưa xác nhận'),
+      '- Đã bổ sung README.md: '+(fieldValue('submitGuide')?'Có':'Chưa xác nhận'),
+      '', '> Lưu ý: ghi rõ "Chưa kiểm chứng" nếu chưa thực hiện ca kiểm thử thực tế.',
+      '');
+    return lines.join('\n');
+  }
+  function download(content,filename,type){
+    const url=URL.createObjectURL(new Blob([content],{type:type||'text/plain;charset=utf-8'}));
+    const a=document.createElement('a');a.href=url;a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+  }
+  function setStatus(message,fail=false){const el=byId('exportStatus');el.textContent=message;el.style.color=fail?'#ae3944':'#0d826f';}
+  function exportAnswers(ext){save();download(markdownText(),ext==='txt'?'TRA_LOI.txt':'TRA_LOI.md','text/plain;charset=utf-8');setStatus(`Đã tạo ${ext==='txt'?'TRA_LOI.txt':'TRA_LOI.md'} trên thiết bị. Hãy thêm vào repository GitHub.`);}
+  function validGithub(value){try{const u=new URL(value);return u.protocol==='https:'&&u.hostname.toLowerCase()==='github.com'&&u.pathname.split('/').filter(Boolean).length>=2&&!u.username&&!u.password;}catch(e){return false;}}
+  function checkSubmission(){
+    const issues=[];
+    if(!String(fieldValue('studentId')).trim())issues.push('Thiếu mã sinh viên.');
+    if(!fieldValue('environment'))issues.push('Chưa chọn môi trường lập trình.');
+    if(!fieldValue('ackRules'))issues.push('Chưa xác nhận quy định No-AI.');
+    for(const id of ['q11','q12','q13','q14','q31','q32','q33'])if(!String(fieldValue(id)).trim())issues.push('Chưa điền '+id.toUpperCase()+'.');
+    for(let i=1;i<=4;i++)for(const part of ['start','action','expected','observed','conclusion'])if(!String(fieldValue('t'+i+'_'+part)).trim())issues.push('Thiếu thông tin ca T'+i+': '+part+'.');
+    if(!validGithub(String(fieldValue('githubUrl')).trim()))issues.push('Đường dẫn GitHub phải có dạng https://github.com/tai-khoan/repository');
+    if(!fieldValue('submitSource')||!fieldValue('submitAnswers')||!fieldValue('submitGuide'))issues.push('Chưa xác nhận đủ App.js, TRA_LOI.md và README.md.');
+    if(issues.length){setStatus('Cần kiểm tra ('+issues.length+' mục): '+issues.slice(0,5).join(' ') +(issues.length>5?' …':''),true);}
+    else{setStatus('Các trường thông tin đã điền đầy đủ. Hãy gửi link GitHub theo kênh giảng viên cung cấp; trang này CHƯA nộp bài.');}
+  }
+  async function copySubmission(){
+    const url=String(fieldValue('githubUrl')||'').trim();
+    if(!validGithub(url)){setStatus('Vui lòng nhập link repository GitHub hợp lệ trước khi sao chép.',true);byId('githubUrl').focus();return;}
+    const message=`PRE-TEST E1-A | Mã SV: ${literal(fieldValue('studentId'))} | GitHub: ${url} | Commit: ${literal(fieldValue('commitId'))}`;
+    try{await navigator.clipboard.writeText(message);setStatus('Đã sao chép thông tin nộp bài. Dán vào biểu mẫu giảng viên cung cấp.');}
+    catch(e){
+      const tmp=document.createElement('textarea');tmp.value=message;tmp.style.position='fixed';tmp.style.left='-9999px';document.body.appendChild(tmp);tmp.select();
+      const ok=document.execCommand('copy');tmp.remove();setStatus(ok?'Đã sao chép thông tin nộp bài.':'Không sao chép được. Hãy chọn và sao chép đường dẫn GitHub thủ công.',!ok);
+    }
+  }
+  const fmt=seconds=>{const n=Math.max(0,Math.ceil(seconds));return String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0')};
+  function renderTimer(){
+    if(!timerDeadline){byId('timer').textContent='45:00';byId('timerAction').textContent='Bắt đầu';byId('timerNote').textContent='Chỉ đếm giờ khi bấm Bắt đầu. Hết giờ không tự khóa bài.';return;}
+    const secs=(timerDeadline-Date.now())/1000;
+    byId('timer').textContent=fmt(secs);
+    byId('timerAction').textContent='Đã bắt đầu';byId('timerAction').disabled=true;
+    if(secs<=0){byId('timer').classList.add('ended');byId('timerNote').textContent='Hết 45 phút tham khảo. Theo dõi chỉ dẫn của giảng viên; bản nháp không bị xóa.';}
+    else{byId('timerNote').textContent='Đồng hồ tiếp tục sau khi tải lại trang, dựa trên thời gian thiết bị.';}
+  }
+  byId('timerAction').addEventListener('click',()=>{
+    if(timerDeadline)return;
+    if(!byId('studentId').value.trim()){setStatus('Hãy nhập mã sinh viên trước khi bắt đầu đồng hồ.',true);byId('studentId').focus();return;}
+    if(!byId('ackRules').checked){setStatus('Hãy xác nhận quy định No-AI trước khi bắt đầu.',true);byId('ackRules').focus();return;}
+    timerDeadline=Date.now()+45*60*1000;storageWrite(TIMER_STORAGE,String(timerDeadline));renderTimer();
+  });
+  setInterval(renderTimer,1000);
+  for(const id of inputs){const el=byId(id);el.addEventListener(el.tagName==='SELECT'||el.type==='checkbox'?'change':'input',scheduleSave)}
+  byId('exportTop').addEventListener('click',()=>exportAnswers('md'));
+  byId('exportMd').addEventListener('click',()=>exportAnswers('md'));
+  byId('exportTxt').addEventListener('click',()=>exportAnswers('txt'));
+  byId('checkSubmission').addEventListener('click',checkSubmission);
+  byId('copySubmission').addEventListener('click',copySubmission);
+  byId('printBtn').addEventListener('click',()=>window.print());
+  byId('clearDraft').addEventListener('click',()=>{
+    if(!window.confirm('Xóa toàn bộ câu trả lời lưu trên trình duyệt này, bao gồm đồng hồ? Hãy tải TRA_LOI.md trước nếu cần giữ bài.'))return;
+    autosaveAllowed=false;for(const id of inputs){const el=byId(id);if(el.type==='checkbox')el.checked=false;else el.value='';}
+    autosaveAllowed=true;storageRemove(STORAGE);storageRemove(TIMER_STORAGE);timerDeadline=null;byId('timer').classList.remove('ended');renderTimer();updateProgress();byId('exportStatus').textContent='';byId('saveStatus').textContent='Đã xóa bản nháp trên thiết bị này.';
+  });
+  // Passive navigation highlight, no external dependencies.
+  const links=[...document.querySelectorAll('.nav-link')];
+  for(const l of links)l.addEventListener('click',()=>{links.forEach(x=>x.classList.toggle('active',x===l));});
+  restore();
+})();
+</script>
+</body>
+</html>
